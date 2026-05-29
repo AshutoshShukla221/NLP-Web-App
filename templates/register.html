@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NLP APP | Login Page</title>
+</head>
+<body>
+    <h1>NLP App</h1>
+     <h3>Registration Page</h3>
+
+     {%if message%}
+     <p style="color: red;">{{message}}</p>
+     {%endif%}
+
+    <form action="/perform_registration" method="post">
+        <label for="">User Name:</label><br>
+        <input type="text" name="userName" id="" required><br>
+        <br>
+        <label for="">Email:</label><br>
+        <input type="email" name="userEmail" required><br>
+        <br>
+        <label for="">Password:</label><br>
+        <input type="password" name="userPassword" id="" required><br>
+        <br>
+        <input type="submit" value="Register">
+
+
+
+
+    </form>
+
+    <p>Already a Member?<a href="/">Click Here</a></p>
+</body>
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NLP APP | Sentiment Analysis</title>
+</head>
+<body>
+    <h1>NLP App</h1>
+     <h3>Sentiment Analysis</h3>
+
+     <form action="/perform_sentiment" method="post">
+        <label for="">Enter your text here</label><br>
+        <br>
+        <textarea  name="inputSenti" id="" rows="10" cols="80">
+            
+        </textarea><br>
+        <br>
+        <input type="submit" value="Perform Sentiment Anlaysis">
+     </form>
+     {%if message%}
+     <p style>{{message}}</p>
+     {%endif%}
+</body>
+</html>

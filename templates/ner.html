@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NLP APP | NER</title>
+</head>
+<body>
+    <h1>NLP App</h1>
+     <h3>NER</h3>
+
+     <form action="/perform_ner" method="post">
+        <label for="">Enter your text here</label><br>
+        <br>
+        <textarea  name="inputNER" id="" rows="10" cols="80">
+            
+        </textarea><br>
+        <br>
+        <input type="submit" value="Perform NER">
+     </form>
+     {%if message%}
+     <pre>{{message}}</pre>
+     {%endif%}
+    
+</body>
+</html>

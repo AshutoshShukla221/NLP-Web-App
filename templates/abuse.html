@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NLP APP | Abuse Detection</title>
+</head>
+<body>
+    <h1>NLP App</h1>
+     <h3>Sentiment Analysis</h3>
+
+     <form action="/perform_abuseDetection" method="post">
+        <label for="">Enter your text here</label><br>
+        <br>
+        <textarea  name="inputAbuse" id="" rows="10" cols="80">
+            
+        </textarea><br>
+        <br>
+        <input type="submit" value="Perform Abuse Detection">
+     </form>
+     {%if message%}
+     <p style>{{message}}</p>
+     {%endif%}
+    
+</body>
+</html>

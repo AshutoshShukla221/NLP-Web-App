@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NLP APP | Login Page</title>
+    <style>
+    .success{
+        color:green;
+    }
+    .error{
+        color:red;
+    }
+</style>
+</head>
+
+<body>
+    <h1>NLP App</h1>
+
+    <h3>LogIn Page</h3>
+
+    {% if message%}
+    <p class="{{message_type}}">
+     {{message}}</p>
+    {%endif%}
+
+    <form action="/perform_login" method="post">
+        <label for="">Email</label><br>
+        <input type="email" name="userEmail"><br>
+        <br>
+        <label for="">Password</label><br>
+        <input type="password" name="userPassword" id=""><br>
+        <br>
+        <input type="submit" value="Login">
+
+
+
+
+    </form>
+
+    <p>Not a Member?<a href="/register">Click Here</a></p>
+
+    
+</body>
+</html>
